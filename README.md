@@ -1,1 +1,1 @@
-Heu, its free wallpaper for everyone
+Hey, its free wallpaper for everyone
